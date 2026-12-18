@@ -1,0 +1,19 @@
+
+MUTUAL FUND DATA QUALITY SUMMARY
+
+Total funds in fund master: 40
+Unique fund master AMFI codes: 40
+Unique NAV history AMFI codes: 40
+
+Matched AMFI codes: 40
+Missing AMFI codes: 0
+Extra NAV codes: 0
+
+Missing codes: []
+Extra codes: []
+
+Missing values in fund master: 0
+Duplicate rows in fund master: 0
+
+Missing values in NAV history: 0
+Duplicate rows in NAV history: 0
